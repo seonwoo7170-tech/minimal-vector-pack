@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs>
+<linearGradient id="g0" gradientUnits="userSpaceOnUse" x1="1314.2" y1="-612.8" x2="-383" y2="178.6"><stop offset="0%" stop-color="#080D1C" stop-opacity="1"/><stop offset="55%" stop-color="#070B16" stop-opacity="1"/><stop offset="100%" stop-color="#03050C" stop-opacity="1"/></linearGradient>
+<radialGradient id="g1" gradientUnits="userSpaceOnUse" cx="300" cy="150" r="820" gradientTransform="translate(300 150) scale(1 0.8049) translate(-300 -150)"><stop offset="0%" stop-color="#4F46E5" stop-opacity="0.92"/><stop offset="45%" stop-color="#4338CA" stop-opacity="0.55"/><stop offset="100%" stop-color="#4338CA" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" gradientUnits="userSpaceOnUse" cx="1430" cy="780" r="780" gradientTransform="translate(1430 780) scale(1 0.7949) translate(-1430 -780)"><stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.62"/><stop offset="50%" stop-color="#0E7490" stop-opacity="0.3"/><stop offset="100%" stop-color="#0E7490" stop-opacity="0"/></radialGradient>
+<radialGradient id="g3" gradientUnits="userSpaceOnUse" cx="1180" cy="120" r="640" gradientTransform="translate(1180 120) scale(1 0.8438) translate(-1180 -120)"><stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.55"/><stop offset="50%" stop-color="#6D28D9" stop-opacity="0.26"/><stop offset="100%" stop-color="#6D28D9" stop-opacity="0"/></radialGradient>
+<radialGradient id="g4" gradientUnits="userSpaceOnUse" cx="520" cy="940" r="720" gradientTransform="translate(520 940) scale(1 0.6944) translate(-520 -940)"><stop offset="0%" stop-color="#14B8A6" stop-opacity="0.34"/><stop offset="55%" stop-color="#0F766E" stop-opacity="0.14"/><stop offset="100%" stop-color="#0F766E" stop-opacity="0"/></radialGradient>
+<radialGradient id="g5" gradientUnits="userSpaceOnUse" cx="880" cy="470" r="520" gradientTransform="translate(880 470) scale(1 0.8462) translate(-880 -470)"><stop offset="0%" stop-color="#EC4899" stop-opacity="0.22"/><stop offset="100%" stop-color="#BE185D" stop-opacity="0"/></radialGradient>
+<radialGradient id="g6" gradientUnits="userSpaceOnUse" cx="150" cy="520" r="420" gradientTransform="translate(150 520) scale(1 0.9048) translate(-150 -520)"><stop offset="0%" stop-color="#3B82F6" stop-opacity="0.34"/><stop offset="100%" stop-color="#1D4ED8" stop-opacity="0"/></radialGradient>
+<radialGradient id="g7" gradientUnits="userSpaceOnUse" cx="700" cy="330" r="300" gradientTransform="translate(700 330) scale(1 0.8) translate(-700 -330)"><stop offset="0%" stop-color="#C7D2FE" stop-opacity="0.3"/><stop offset="50%" stop-color="#818CF8" stop-opacity="0.1"/><stop offset="100%" stop-color="#6366F1" stop-opacity="0"/></radialGradient>
+<radialGradient id="g8" gradientUnits="userSpaceOnUse" cx="1180" cy="640" r="420" gradientTransform="translate(1180 640) scale(1 0.4762) translate(-1180 -640)"><stop offset="0%" stop-color="#67E8F9" stop-opacity="0.26"/><stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+<radialGradient id="g9" gradientUnits="userSpaceOnUse" cx="800" cy="450" r="1248" gradientTransform="translate(800 450) scale(1 0.6891) translate(-800 -450)"><stop offset="0%" stop-color="#05070C" stop-opacity="0"/><stop offset="55%" stop-color="#05070C" stop-opacity="0.147"/><stop offset="100%" stop-color="#05070C" stop-opacity="0.42"/></radialGradient>
+<filter id="grain" x="0" y="0" width="100%" height="100%" filterUnits="userSpaceOnUse"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4" stitchTiles="stitch" result="n"/><feColorMatrix in="n" type="saturate" values="0"/></filter>
+</defs>
+<rect width="1600" height="1000" fill="url(#g0)"/>
+<ellipse cx="300" cy="150" rx="820" ry="660" fill="url(#g1)"/>
+<ellipse cx="1430" cy="780" rx="780" ry="620" fill="url(#g2)"/>
+<ellipse cx="1180" cy="120" rx="640" ry="540" fill="url(#g3)"/>
+<ellipse cx="520" cy="940" rx="720" ry="500" fill="url(#g4)"/>
+<ellipse cx="880" cy="470" rx="520" ry="440" fill="url(#g5)"/>
+<ellipse cx="150" cy="520" rx="420" ry="380" fill="url(#g6)"/>
+<ellipse cx="700" cy="330" rx="300" ry="240" fill="url(#g7)"/>
+<ellipse cx="1180" cy="640" rx="420" ry="200" fill="url(#g8)"/>
+<ellipse cx="800" cy="450" rx="1248" ry="860" fill="url(#g9)"/>
+<rect width="1600" height="1000" filter="url(#grain)" opacity="0.055"/>
+</svg>

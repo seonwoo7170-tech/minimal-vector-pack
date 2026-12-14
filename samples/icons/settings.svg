@@ -1,0 +1,5 @@
+<!-- settings - Minimal UI & Productivity Vector Pack -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#111827" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M 10.28 5.73 L 10.57 3.42 L 13.43 3.42 L 13.72 5.73 L 15.22 6.35 L 17.05 4.92 L 19.08 6.95 L 17.65 8.78 L 18.27 10.28 L 20.58 10.57 L 20.58 13.43 L 18.27 13.72 L 17.65 15.22 L 19.08 17.05 L 17.05 19.08 L 15.22 17.65 L 13.72 18.27 L 13.43 20.58 L 10.57 20.58 L 10.28 18.27 L 8.78 17.65 L 6.95 19.08 L 4.92 17.05 L 6.35 15.22 L 5.73 13.72 L 3.42 13.43 L 3.42 10.57 L 5.73 10.28 L 6.35 8.78 L 4.92 6.95 L 6.95 4.92 L 8.78 6.35 Z" fill="none"/>
+  <circle cx="12" cy="12" r="3.1" fill="none"/>
+</svg>

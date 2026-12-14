@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minimal UI &amp; Productivity Vector Pack — 60 SVG icons + 12 backgrounds (free)</title>
+<meta name="description" content="A free 24×24 outline icon set (60 icons in light and dark, 120 SVG files) plus 12 vector gradient backgrounds, 1600×1000 SVG and optimized PNG. Commercial license, no attribution required.">
+<link rel="canonical" href="https://seonwoo7170-tech.github.io/minimal-vector-pack/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Minimal UI &amp; Productivity Vector Pack — 60 SVG icons + 12 backgrounds">
+<meta property="og:description" content="120 outline SVG icons (light + dark) and 12 vector gradient backgrounds. Free download, commercial license.">
+<meta property="og:url" content="https://seonwoo7170-tech.github.io/minimal-vector-pack/">
+<meta property="og:image" content="https://seonwoo7170-tech.github.io/minimal-vector-pack/assets/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://seonwoo7170-tech.github.io/minimal-vector-pack/assets/cover.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234f46e5' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M8.4 12.3l2.4 2.4 4.8-4.9'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#0b0f1a; --body:#39415a; --muted:#6b7387; --line:#e6e8ef; --line-strong:#d5d9e4;
+    --accent:#4f46e5; --accent-soft:#eef0ff; --bg:#ffffff; --bg-soft:#f7f8fb;
+    --radius:16px; --maxw:1120px;
+    --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,"Helvetica Neue",Arial,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--body);font-family:var(--font);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  h1,h2,h3{color:var(--ink);letter-spacing:-.02em;line-height:1.15;margin:0}
+  h1{font-size:clamp(30px,5vw,50px);font-weight:800}
+  h2{font-size:clamp(23px,3.2vw,32px);font-weight:750}
+  h3{font-size:17px;font-weight:700;letter-spacing:-.01em}
+  p{margin:0}
+  .eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+  /* ---------- nav ---------- */
+  header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;gap:18px;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:750;color:var(--ink);text-decoration:none;font-size:15px;letter-spacing:-.01em}
+  .brand svg{width:22px;height:22px}
+  .nav-links{display:flex;gap:22px;margin-left:auto;font-size:14px;font-weight:520}
+  .nav-links a{text-decoration:none;color:var(--muted)}
+  .nav-links a:hover{color:var(--ink)}
+  @media (max-width:720px){.nav-links a:not(.nav-cta){display:none}}
+  .btn{display:inline-flex;align-items:center;gap:9px;padding:12px 20px;border-radius:11px;font-weight:650;font-size:14.5px;text-decoration:none;border:1px solid transparent;transition:transform .15s ease,box-shadow .15s ease,background .15s ease}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px -8px rgba(79,70,229,.75)}
+  .btn-primary:hover{background:#4338ca}
+  .btn-ghost{background:#fff;color:var(--ink);border-color:var(--line-strong)}
+  .btn-ghost:hover{border-color:#b9bfd0}
+  .btn-sm{padding:9px 15px;font-size:13.5px;border-radius:9px}
+  .nav-cta{background:var(--ink);color:#fff!important;padding:9px 16px;border-radius:9px;font-weight:620}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;overflow:hidden;color:#dfe3f5;background:
+    radial-gradient(900px 420px at 12% -10%,rgba(99,102,241,.55),transparent 60%),
+    radial-gradient(700px 380px at 88% 8%,rgba(6,182,212,.42),transparent 62%),
+    linear-gradient(160deg,#0a0e1c 0%,#111a35 55%,#0a1b25 100%)}
+  .hero-in{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:76px 0 70px}
+  @media (max-width:900px){.hero-in{grid-template-columns:1fr;gap:36px;padding:56px 0 52px}}
+  .chip{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:99px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);font-size:12px;font-weight:650;letter-spacing:.1em;text-transform:uppercase;color:#c7cdf0}
+  .chip i{width:7px;height:7px;border-radius:99px;background:#34d399;display:inline-block}
+  .hero h1{color:#fff;margin:20px 0 0;font-size:clamp(31px,4.4vw,52px)}
+  .hero h1 em{font-style:normal;background:linear-gradient(92deg,#a5b4fc,#67e8f9);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p.lead{margin-top:18px;font-size:17.5px;max-width:52ch;color:#b9c1dd}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .hero-cta .btn-ghost{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.22);color:#fff}
+  .hero-cta .btn-ghost:hover{background:rgba(255,255,255,.14)}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:26px;font-size:13.5px;color:#9aa4c8}
+  .hero-meta span{display:flex;align-items:center;gap:7px}
+  .hero-meta b{color:#e8ecff;font-weight:650}
+  .hero-art{position:relative}
+  .hero-art img{border-radius:14px;box-shadow:0 30px 60px -30px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.09)}
+
+  /* ---------- sections ---------- */
+  section{padding:74px 0}
+  section.alt{background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .sec-head{max-width:64ch;margin-bottom:34px}
+  .sec-head h2{margin-top:12px}
+  .sec-head p{margin-top:12px;color:var(--muted);font-size:16.5px}
+
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  @media (max-width:820px){.stats{grid-template-columns:repeat(2,1fr)}}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px}
+  .stat b{display:block;color:var(--ink);font-size:28px;font-weight:800;letter-spacing:-.03em}
+  .stat span{font-size:13px;color:var(--muted)}
+
+  /* icon grid */
+  .icon-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:12px}
+  .icon-cell{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 8px 12px;text-align:center;transition:border-color .15s ease,box-shadow .15s ease,transform .15s ease}
+  .icon-cell:hover{border-color:#c7cbff;box-shadow:0 6px 18px -10px rgba(79,70,229,.5);transform:translateY(-2px)}
+  .icon-cell img{width:26px;height:26px;margin:0 auto 10px}
+  .icon-cell span{display:block;font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums;letter-spacing:.01em}
+
+  .bg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+  @media (max-width:760px){.bg-grid{grid-template-columns:1fr}}
+  .bg-cell{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+  .bg-cell img{width:100%;aspect-ratio:16/10;object-fit:cover}
+  .bg-cell div{padding:11px 15px;font-size:13px;color:var(--muted);display:flex;justify-content:space-between;gap:10px}
+  .bg-cell b{color:var(--ink);font-weight:650}
+
+  .full-preview{margin-top:26px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+  .full-preview img{width:100%}
+  .caption{padding:12px 18px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+
+  /* spec table */
+  table.specs{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;font-size:14.5px}
+  table.specs th,table.specs td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line);vertical-align:top}
+  table.specs th{width:34%;color:var(--ink);font-weight:650;background:#fbfbfd}
+  table.specs tr:last-child th,table.specs tr:last-child td{border-bottom:0}
+
+  /* product cards */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media (max-width:900px){.cards{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:620px){.cards{grid-template-columns:1fr}}
+  .card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-decoration:none;transition:border-color .15s ease,box-shadow .2s ease,transform .15s ease}
+  .card:hover{border-color:#c7cbff;box-shadow:0 16px 34px -22px rgba(15,23,42,.45);transform:translateY(-3px)}
+  .card-top{height:96px;display:flex;align-items:center;justify-content:space-between;padding:0 20px}
+  .card-top img{width:28px;height:28px;filter:invert(1) brightness(2)}
+  .card-price{font-size:12.5px;font-weight:700;color:#fff;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.28);padding:4px 10px;border-radius:99px;letter-spacing:.02em}
+  .card-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .card-body h3{font-size:15.5px;line-height:1.35}
+  .card-body p{font-size:13.5px;color:var(--muted);line-height:1.55;flex:1}
+  .card-link{font-size:13px;font-weight:650;color:var(--accent);display:inline-flex;align-items:center;gap:6px;margin-top:4px}
+  .card.g0 .card-top{background:linear-gradient(135deg,#4f46e5,#0ea5e9)}
+  .card.g1 .card-top{background:linear-gradient(135deg,#0f766e,#0ea5e9)}
+  .card.g2 .card-top{background:linear-gradient(135deg,#7c3aed,#db2777)}
+  .card.g3 .card-top{background:linear-gradient(135deg,#0b1220,#334155)}
+  .card.g4 .card-top{background:linear-gradient(135deg,#b45309,#f59e0b)}
+  .card.g5 .card-top{background:linear-gradient(135deg,#be123c,#7c3aed)}
+
+  /* license / faq */
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  @media (max-width:860px){.two{grid-template-columns:1fr}}
+  .panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .panel ul{margin:14px 0 0;padding-left:18px;font-size:14.5px;color:var(--body)}
+  .panel li{margin-bottom:8px}
+  .yes{color:#047857;font-weight:650}
+  .no{color:#b91c1c;font-weight:650}
+  details{border-bottom:1px solid var(--line);padding:14px 0}
+  details:last-child{border-bottom:0}
+  summary{cursor:pointer;font-weight:650;color:var(--ink);font-size:15px;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"+";display:inline-block;width:18px;color:var(--accent);font-weight:700}
+  details[open] summary::before{content:"–"}
+  details p{margin:10px 0 0 18px;font-size:14.5px;color:var(--muted)}
+
+  /* download band */
+  .band{background:linear-gradient(135deg,#0b1220,#1e1b4b 60%,#0b3b47);color:#dbe0f4;border-radius:22px;padding:44px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+  .band h2{color:#fff;font-size:clamp(21px,2.6vw,29px)}
+  .band p{margin-top:8px;color:#a9b3d4;font-size:15px;max-width:52ch}
+  .band .btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.25);color:#fff}
+
+  footer{border-top:1px solid var(--line);padding:34px 0 46px;font-size:13.5px;color:var(--muted)}
+  .foot{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;justify-content:space-between}
+  .foot a{text-decoration:none;color:var(--muted)}
+  .foot a:hover{color:var(--ink)}
+  .foot-links{display:flex;flex-wrap:wrap;gap:18px}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.4 12.3l2.4 2.4 4.8-4.9"/></svg>
+      Minimal Vector Pack
+    </a>
+    <nav class="nav-links">
+      <a href="#icons">Icons</a>
+      <a href="#backgrounds">Backgrounds</a>
+      <a href="#specs">Specs</a>
+      <a href="#tools">Other tools</a>
+      <a href="#license">License</a>
+      <a class="nav-cta" href="https://seonwoo6.gumroad.com/l/minimal-vector-pack">Free download</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" style="padding:0">
+    <div class="wrap hero-in">
+      <div>
+        <span class="chip"><i></i> 60 icons · 12 backgrounds · vector</span>
+        <h1>Minimal UI &amp; Productivity <em>Vector Pack</em></h1>
+        <p class="lead">A consistent 24×24 outline icon set and twelve gradient backgrounds for dashboards, docs, decks and landing pages. Light and dark themes, live SVG gradients, and a commercial license — free to download.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="https://seonwoo6.gumroad.com/l/minimal-vector-pack">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M6.5 10.5L12 16l5.5-5.5"/><path d="M4 20h16"/></svg>
+            Download the pack — free
+          </a>
+          <a class="btn btn-ghost" href="https://github.com/seonwoo7170-tech/minimal-vector-pack">View source on GitHub</a>
+        </div>
+        <div class="hero-meta">
+          <span><b>120</b> SVG icons</span>
+          <span><b>12</b> backgrounds</span>
+          <span><b>$0+</b> pay what you want</span>
+          <span><b>No</b> attribution required</span>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="assets/cover.png" width="1280" height="720" alt="Cover of the Minimal UI and Productivity Vector Pack: 60 outline icons on dark tiles above twelve gradient background thumbnails." fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <section id="inside">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>60</b><span>icons, 5 categories</span></div>
+        <div class="stat"><b>120</b><span>SVG files · light + dark</span></div>
+        <div class="stat"><b>12</b><span>backgrounds at 1600×1000</span></div>
+        <div class="stat"><b>146</b><span>files in the ZIP · 882 KB</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="icons" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">The icon set</span>
+        <h2>60 icons on a 24×24 grid, identical weight in every file</h2>
+        <p>Every icon is hand-drawn on the same grid with a 1.75px stroke, round caps and round joins, so they line up at the same visual weight in a toolbar, a sidebar, a table or a feature grid. Twenty of them are shown below as live SVG — the download includes all sixty, plus the dark-theme duplicates.</p>
+      </div>
+      <div class="icon-grid">
+        <div class="icon-cell"><img src="samples/icons/check-circle.svg" width="26" height="26" alt="check-circle icon"><span>check-circle</span></div>
+        <div class="icon-cell"><img src="samples/icons/calendar.svg" width="26" height="26" alt="calendar icon"><span>calendar</span></div>
+        <div class="icon-cell"><img src="samples/icons/clock.svg" width="26" height="26" alt="clock icon"><span>clock</span></div>
+        <div class="icon-cell"><img src="samples/icons/gauge.svg" width="26" height="26" alt="gauge icon"><span>gauge</span></div>
+        <div class="icon-cell"><img src="samples/icons/table.svg" width="26" height="26" alt="table icon"><span>table</span></div>
+        <div class="icon-cell"><img src="samples/icons/grid.svg" width="26" height="26" alt="grid icon"><span>grid</span></div>
+        <div class="icon-cell"><img src="samples/icons/search.svg" width="26" height="26" alt="search icon"><span>search</span></div>
+        <div class="icon-cell"><img src="samples/icons/bell.svg" width="26" height="26" alt="bell icon"><span>bell</span></div>
+        <div class="icon-cell"><img src="samples/icons/heart.svg" width="26" height="26" alt="heart icon"><span>heart</span></div>
+        <div class="icon-cell"><img src="samples/icons/book-open.svg" width="26" height="26" alt="book-open icon"><span>book-open</span></div>
+        <div class="icon-cell"><img src="samples/icons/file-text.svg" width="26" height="26" alt="file-text icon"><span>file-text</span></div>
+        <div class="icon-cell"><img src="samples/icons/folder.svg" width="26" height="26" alt="folder icon"><span>folder</span></div>
+        <div class="icon-cell"><img src="samples/icons/download.svg" width="26" height="26" alt="download icon"><span>download</span></div>
+        <div class="icon-cell"><img src="samples/icons/code.svg" width="26" height="26" alt="code icon"><span>code</span></div>
+        <div class="icon-cell"><img src="samples/icons/database.svg" width="26" height="26" alt="database icon"><span>database</span></div>
+        <div class="icon-cell"><img src="samples/icons/lock.svg" width="26" height="26" alt="lock icon"><span>lock</span></div>
+        <div class="icon-cell"><img src="samples/icons/shield-check.svg" width="26" height="26" alt="shield-check icon"><span>shield-check</span></div>
+        <div class="icon-cell"><img src="samples/icons/settings.svg" width="26" height="26" alt="settings icon"><span>settings</span></div>
+        <div class="icon-cell"><img src="samples/icons/link.svg" width="26" height="26" alt="link icon"><span>link</span></div>
+        <div class="icon-cell"><img src="samples/icons/activity.svg" width="26" height="26" alt="activity icon"><span>activity</span></div>
+      </div>
+      <div class="full-preview">
+        <img src="assets/preview-icons-60.png" width="1800" height="1398" alt="All sixty outline icons with their names, plus a dark-theme row" loading="lazy">
+        <div class="caption">
+          <span>All 60 icons, with the dark-theme (#F9FAFB) set.</span>
+          <span>Productivity &amp; Time · Files &amp; Notes · Analytics &amp; Data · Media &amp; Interface · Dev &amp; System</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="backgrounds">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">The backgrounds</span>
+        <h2>12 geometric and gradient backgrounds at 1600×1000</h2>
+        <p>Each background ships twice: an SVG that keeps its gradients live (recolour one stop and the whole image follows) and a palette-optimized PNG for slides, hero banners and app backgrounds. Three of the twelve are shown below.</p>
+      </div>
+      <div class="bg-grid">
+        <div class="bg-cell"><img src="samples/backgrounds/01-aurora-mesh.svg" width="1600" height="1000" alt="Aurora Mesh background: layered indigo, cyan and violet gradient" loading="lazy"><div><b>Aurora Mesh</b><span>01</span></div></div>
+        <div class="bg-cell"><img src="samples/backgrounds/02-topographic.svg" width="1600" height="1000" alt="Topographic background: contour lines on warm paper" loading="lazy"><div><b>Topographic</b><span>02</span></div></div>
+        <div class="bg-cell"><img src="samples/backgrounds/09-soft-blobs.svg" width="1600" height="1000" alt="Soft Blobs background: pastel peach, lilac, mint and sky mesh" loading="lazy"><div><b>Soft Blobs</b><span>09</span></div></div>
+      </div>
+      <div class="full-preview">
+        <img src="assets/preview-backgrounds-12.png" width="1800" height="1700" alt="All twelve backgrounds: Aurora Mesh, Topographic, Isometric Grid, Dot Matrix, Organic Waves, Duotone Grain, Diagonal Stripes, Concentric Ripple, Soft Blobs, Hex Mesh, Glass Panels, Sunset Haze" loading="lazy">
+        <div class="caption"><span>All 12 backgrounds · 1600×1000 · 16:10</span><span>SVG with live gradients + optimized PNG (47–173 KB each)</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="specs" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Specs</span>
+        <h2>What is in the ZIP</h2>
+        <p>One download, 146 files, 882 KB. Nothing to install and no Figma library required — the files are plain SVG and PNG.</p>
+      </div>
+      <table class="specs">
+        <tr><th>Icons</th><td>60 icons × 2 themes = 120 SVG files · 24×24 viewBox · stroke 1.75 · round cap and join · outline style, no fill</td></tr>
+        <tr><th>Icon colours</th><td>Light #111827 (for light surfaces) and dark #F9FAFB (for dark surfaces). Change <code>stroke</code> and <code>stroke-width</code> to restyle.</td></tr>
+        <tr><th>Backgrounds</th><td>12 × 1600×1000 · SVG with live gradients and a grain filter + matching optimized PNG</td></tr>
+        <tr><th>Works in</th><td>Figma, Sketch, Illustrator, Affinity, Inkscape · VS Code and any web project · Keynote, PowerPoint, Google Slides · Notion, Confluence, Google Docs</td></tr>
+        <tr><th>Also included</th><td>README.txt with the full icon list and pairing suggestions, LICENSE.txt in plain English</td></tr>
+        <tr><th>Price</th><td><b>$0+</b> on Gumroad — name a fair price ($3 is suggested) or take it for free</td></tr>
+        <tr><th>License</th><td>Personal and commercial use, including paid client work · no resale or redistribution of the files · attribution not required</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section id="quickstart">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>Get the pack</h2>
+          <p>Free download on Gumroad. A price of $0 is fine — paying is optional, and it goes straight back into making more of these.</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn btn-primary" href="https://seonwoo6.gumroad.com/l/minimal-vector-pack">Download — $0+</a>
+          <a class="btn btn-ghost" href="https://github.com/seonwoo7170-tech/minimal-vector-pack">GitHub repo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Made by the same person</span>
+        <h2>Small tools, templates and printables</h2>
+        <p>If the pack saved you an afternoon, these are the other things I build for people who work the same way — a spreadsheet that reads the news for you, a page auditor, and planners you will still be using in December.</p>
+      </div>
+      <div class="cards">
+        <a class="card g1" href="https://seonwoo6.gumroad.com/l/rss-briefing-google-sheets">
+          <div class="card-top"><img src="samples/icons/grid.svg" width="28" height="28" alt=""><span class="card-price">$7</span></div>
+          <div class="card-body">
+            <h3>RSS Briefing — news collector &amp; daily email digest</h3>
+            <p>A Google Sheets template with Apps Script that pulls your RSS, Atom and news-sitemap feeds, de-duplicates and filters by keyword, then emails an HTML digest every morning at 07:00.</p>
+            <span class="card-link">See on Gumroad →</span>
+          </div>
+        </a>
+        <a class="card g2" href="https://seonwoo6.gumroad.com/l/pagepulse-seo-inspector">
+          <div class="card-top"><img src="samples/icons/gauge.svg" width="28" height="28" alt=""><span class="card-price">$9</span></div>
+          <div class="card-body">
+            <h3>PagePulse — SEO &amp; content inspector for Chrome</h3>
+            <p>A Manifest V3 extension that scores a page's SEO structure in one click: heading outline, alt-text coverage, meta and OG tags, JSON-LD, canonical and links. Runs locally, no API keys.</p>
+            <span class="card-link">See on Gumroad →</span>
+          </div>
+        </a>
+        <a class="card g3" href="https://seonwoo6.gumroad.com/l/2027-minimalist-planner">
+          <div class="card-top"><img src="samples/icons/calendar.svg" width="28" height="28" alt=""><span class="card-price">$8</span></div>
+          <div class="card-body">
+            <h3>2027 Minimalist Life &amp; Habit Planner — A4 + US Letter</h3>
+            <p>24 pages, two page sizes, no decoration to get in the way: yearly overview, monthly spreads, weekly time-blocking, habit tracker and a 10-minute routine tracker. Print it or write on it in GoodNotes.</p>
+            <span class="card-link">See on Gumroad →</span>
+          </div>
+        </a>
+        <a class="card g4" href="https://seonwoo6.gumroad.com/l/2027-minimal-planner-kr">
+          <div class="card-top"><img src="samples/icons/calendar.svg" width="28" height="28" alt=""><span class="card-price">$6</span></div>
+          <div class="card-body">
+            <h3>2027 미니멀 플래너 — 한국어판 (A4 · 22p)</h3>
+            <p>연간 달력, 월간 플래너 12장, 주간 타임블록, 습관 트래커, 10분 루틴 트래커. A4 인쇄용 PDF, 아이패드 굿노트 필기 지원. 한국어로 된 같은 플래너의 22페이지 버전.</p>
+            <span class="card-link">See on Gumroad →</span>
+          </div>
+        </a>
+        <a class="card g5" href="https://seonwoo6.gumroad.com/l/bgm-2-track-pack">
+          <div class="card-top"><img src="samples/icons/activity.svg" width="28" height="28" alt=""><span class="card-price">$3</span></div>
+          <div class="card-body">
+            <h3>Royalty-Free BGM 2-Track Pack</h3>
+            <p>Two background tracks as MP3 — a lo-fi study beat and a corporate tech beat — for videos, ads, streams and presentations. Full licence terms on the product page.</p>
+            <span class="card-link">See on Gumroad →</span>
+          </div>
+        </a>
+        <a class="card g0" href="https://seonwoo6.gumroad.com/l/minimal-vector-pack">
+          <div class="card-top"><img src="samples/icons/check-circle.svg" width="28" height="28" alt=""><span class="card-price">$0+</span></div>
+          <div class="card-body">
+            <h3>Minimal UI &amp; Productivity Vector Pack</h3>
+            <p>This page's icon set: 60 icons in light and dark plus 12 backgrounds, 146 files. Free — pay what you want if it earns its keep.</p>
+            <span class="card-link">Download free →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="license">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">License</span>
+        <h2>Use them in your work. Don't sell the files.</h2>
+        <p>The full terms are in <a href="LICENSE" style="color:var(--accent);font-weight:600">LICENSE</a>, and they fit on one screen.</p>
+      </div>
+      <div class="two">
+        <div class="panel">
+          <h3>You may</h3>
+          <ul>
+            <li><span class="yes">✓</span> Use the icons and backgrounds in unlimited personal and commercial projects</li>
+            <li><span class="yes">✓</span> Ship them inside client work, websites, apps, extensions and products you sell</li>
+            <li><span class="yes">✓</span> Put them in slides, documents, ebooks, videos, thumbnails and print</li>
+            <li><span class="yes">✓</span> Recolour, resize, crop and combine them</li>
+            <li><span class="yes">✓</span> Skip attribution — a mention is welcome, never required</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>You may not</h3>
+          <ul>
+            <li><span class="no">✕</span> Resell, sublicense or redistribute the files as-is or lightly changed</li>
+            <li><span class="no">✕</span> Bundle them into another icon set, UI kit, template pack or stock collection</li>
+            <li><span class="no">✕</span> Upload them to asset marketplaces or AI training datasets</li>
+            <li><span class="no">✕</span> Claim authorship of the original files</li>
+            <li><span class="no">✕</span> Use them in a logo or trademark registration</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>Questions people ask before downloading</h2>
+      </div>
+      <details open>
+        <summary>Is it really free?</summary>
+        <p>Yes. The Gumroad checkout is pay-what-you-want with a minimum of $0: enter 0 and download. $3 is the suggested price if you want to support the next set.</p>
+      </details>
+      <details>
+        <summary>Why is the download on Gumroad and not here?</summary>
+        <p>Gumroad handles the file delivery, updates and receipts, so a new version of the pack reaches you by email. This page and the GitHub repository are the public showcase — a few sample icons and backgrounds are in <code>samples/</code> so you can test them in place.</p>
+      </details>
+      <details>
+        <summary>Can I use the icons in a product I sell?</summary>
+        <p>Yes, including paid client work and products you sell, as long as the icons are not the product itself. Bundling them into an icon set, UI kit or template pack that is sold as an asset pack is not allowed.</p>
+      </details>
+      <details>
+        <summary>Do the SVG files need a build step?</summary>
+        <p>No. They are plain SVG 1.1 with no external references. Drop a file into an <code>&lt;img&gt;</code>, inline it, or open it in Figma, Illustrator or Inkscape and edit the paths.</p>
+      </details>
+      <details>
+        <summary>Can I change the stroke weight or colour?</summary>
+        <p>Every file has the same two attributes to edit: <code>stroke="#111827"</code> and <code>stroke-width="1.75"</code>. Set the stroke to <code>currentColor</code> and colour the parent element to theme the whole set with CSS.</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>© 2026 Seonwoo Lee · Minimal UI &amp; Productivity Vector Pack v1.0</div>
+    <div class="foot-links">
+      <a href="https://github.com/seonwoo7170-tech/minimal-vector-pack">GitHub</a>
+      <a href="https://seonwoo6.gumroad.com/">Gumroad store</a>
+      <a href="LICENSE">License</a>
+      <a href="https://github.com/seonwoo7170-tech/minimal-vector-pack/blob/main/README.md">README</a>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Product",
+      "name": "Minimal UI & Productivity Vector Pack (60 SVG icons + 12 backgrounds)",
+      "description": "60 outline SVG icons on a 24x24 grid in light and dark themes (120 files) plus 12 vector gradient backgrounds at 1600x1000 in SVG and optimized PNG. Commercial license, no attribution required.",
+      "image": "https://seonwoo7170-tech.github.io/minimal-vector-pack/assets/cover.png",
+      "brand": {"@type": "Brand", "name": "Seonwoo Lee"},
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://seonwoo6.gumroad.com/l/minimal-vector-pack"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Creator tools and templates",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "RSS Briefing — news collector & daily email digest for Google Sheets", "url": "https://seonwoo6.gumroad.com/l/rss-briefing-google-sheets"},
+        {"@type": "ListItem", "position": 2, "name": "PagePulse — SEO & Content Inspector for Chrome", "url": "https://seonwoo6.gumroad.com/l/pagepulse-seo-inspector"},
+        {"@type": "ListItem", "position": 3, "name": "2027 Minimalist Life & Habit Planner — A4 + US Letter PDF", "url": "https://seonwoo6.gumroad.com/l/2027-minimalist-planner"},
+        {"@type": "ListItem", "position": 4, "name": "2027 미니멀 플래너 — 한국어판 A4 22p", "url": "https://seonwoo6.gumroad.com/l/2027-minimal-planner-kr"},
+        {"@type": "ListItem", "position": 5, "name": "Royalty-Free BGM 2-Track Pack", "url": "https://seonwoo6.gumroad.com/l/bgm-2-track-pack"}
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
