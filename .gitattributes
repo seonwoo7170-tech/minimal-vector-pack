@@ -1,1 +1,3 @@
-samples/ are preview copies; keep assets binary-identical to products/minimal-vector-pack
+# samples/ are preview copies of the assets shipped in products/minimal-vector-pack
+*.png binary
+*.svg text eol=lf
